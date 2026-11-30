@@ -3,11 +3,6 @@ IPGeo
 
 Daily updated free database of subnet-country and subnet-ASN pairs usable in various purposes. It is open, lightweight and less accurate alternative to Maxmind's GeoLite (without cities, latitude and longitude).
 
-Data sources (all from RIPE NCC):
-- country: [delegated extended stats](https://ftp.ripe.net/pub/stats/) of all five RIRs (AFRINIC, APNIC, ARIN, LACNIC, RIPE NCC), country is where the block is registered, not where it is used; blocks marked `EU`, `AP` or `ZZ` are skipped
-- ASN: [RIS](https://ris.ripe.net) BGP routing tables (prefixes seen by at least 10 RIS peers, origin AS) and [AS names](https://ftp.ripe.net/ripe/asnames/asn.txt)
-- country and continent codes are ISO 3166-1 alpha-2, names are English CLDR display names (e.g. `Czechia`, `US`)
-
 ## ipgeo-country.mmdb
 - same structure as GeoLite2-Country (database type `IPGeo`), names in English only
 - example result `{"country": {"iso_code": "CZ", "names": {"en": "Czechia"}}, "continent": {"iso_code": "EU", "names": {"en": "Europe"}}}`
